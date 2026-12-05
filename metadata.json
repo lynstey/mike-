@@ -1,0 +1,6 @@
+{
+  "name": "Makao — Kenyan Stays & BnBs",
+  "description": "Discover and book verified bed-and-breakfasts, coastal villas, highland cottages, and safari stays across Kenya with M-Pesa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
